@@ -1,0 +1,106 @@
+{
+  "large_indices": [
+    {
+      "function": "<method 'convert' of 'ImagingCore' objects>",
+      "calls": 25,
+      "self_ms": 49.1647
+    },
+    {
+      "function": "<method 'copy' of 'ImagingCore' objects>",
+      "calls": 25,
+      "self_ms": 5.8403
+    },
+    {
+      "function": "remap_palette",
+      "calls": 25,
+      "self_ms": 2.4254
+    },
+    {
+      "function": "_tobytes",
+      "calls": 50,
+      "self_ms": 0.1249
+    },
+    {
+      "function": "putpalette",
+      "calls": 25,
+      "self_ms": 0.1228
+    },
+    {
+      "function": "_new",
+      "calls": 50,
+      "self_ms": 0.1188
+    },
+    {
+      "function": "load",
+      "calls": 100,
+      "self_ms": 0.0967
+    },
+    {
+      "function": "convert",
+      "calls": 25,
+      "self_ms": 0.0916
+    },
+    {
+      "function": "<method 'putpalette' of 'ImagingCore' objects>",
+      "calls": 50,
+      "self_ms": 0.0653
+    },
+    {
+      "function": "im",
+      "calls": 250,
+      "self_ms": 0.0578
+    }
+  ],
+  "chi_gif": [
+    {
+      "function": "<built-in method builtins.compile>",
+      "calls": 11,
+      "self_ms": 13.4835
+    },
+    {
+      "function": "<method 'encode' of 'ImagingEncoder' objects>",
+      "calls": 25,
+      "self_ms": 5.0525
+    },
+    {
+      "function": "<built-in method io.open_code>",
+      "calls": 16,
+      "self_ms": 2.6668
+    },
+    {
+      "function": "<built-in method nt.stat>",
+      "calls": 62,
+      "self_ms": 2.2411
+    },
+    {
+      "function": "<method 'convert' of 'ImagingCore' objects>",
+      "calls": 50,
+      "self_ms": 1.8738
+    },
+    {
+      "function": "<built-in method _imp.create_dynamic>",
+      "calls": 1,
+      "self_ms": 0.7006
+    },
+    {
+      "function": "<method 'histogram' of 'ImagingCore' objects>",
+      "calls": 25,
+      "self_ms": 0.6376
+    },
+    {
+      "function": "_path_join",
+      "calls": 192,
+      "self_ms": 0.6344
+    },
+    {
+      "function": "<built-in method marshal.loads>",
+      "calls": 6,
+      "self_ms": 0.5948
+    },
+    {
+      "function": "_get_optimize",
+      "calls": 25,
+      "self_ms": 0.4232
+    }
+  ]
+}
