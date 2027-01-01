@@ -1,0 +1,2146 @@
+[
+  {
+    "order": [
+      "base",
+      "change"
+    ],
+    "base": {
+      "ns": {
+        "import": 45616600,
+        "first_load": 125800,
+        "load": 45420.5,
+        "one_box": 502896.5,
+        "four_boxes": 858169.3333333334,
+        "large_frame": 1751133.3333333333,
+        "sized_labels": 2460387.5,
+        "measure_labels": 1002374.375,
+        "fixed_font": 189572.5,
+        "same_draw": 34542.75
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 0,
+        "peak": 26897
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    },
+    "change": {
+      "ns": {
+        "import": 35263600,
+        "first_load": 87500,
+        "load": 5453.277777777777,
+        "one_box": 336249.0,
+        "four_boxes": 478118.6666666667,
+        "large_frame": 1279537.5,
+        "sized_labels": 1183922.9166666667,
+        "measure_labels": 414288.75,
+        "fixed_font": 123641.0,
+        "same_draw": 20405.416666666668
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 12869,
+        "peak": 27057
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    }
+  },
+  {
+    "order": [
+      "change",
+      "base"
+    ],
+    "change": {
+      "ns": {
+        "import": 35076500,
+        "first_load": 79600,
+        "load": 4994.111111111111,
+        "one_box": 292570.0,
+        "four_boxes": 479894.6666666667,
+        "large_frame": 1269000.0,
+        "sized_labels": 1148239.5833333333,
+        "measure_labels": 406400.0,
+        "fixed_font": 111483.0,
+        "same_draw": 20275.0
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 12869,
+        "peak": 27057
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    },
+    "base": {
+      "ns": {
+        "import": 35367700,
+        "first_load": 81200,
+        "load": 24287.055555555555,
+        "one_box": 326360.0,
+        "four_boxes": 540810.6666666666,
+        "large_frame": 1330533.3333333333,
+        "sized_labels": 1350000.0,
+        "measure_labels": 489492.5,
+        "fixed_font": 112252.5,
+        "same_draw": 20658.5
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 0,
+        "peak": 26897
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    }
+  },
+  {
+    "order": [
+      "base",
+      "change"
+    ],
+    "base": {
+      "ns": {
+        "import": 34810600,
+        "first_load": 79600,
+        "load": 23296.555555555555,
+        "one_box": 314384.5,
+        "four_boxes": 525945.3333333334,
+        "large_frame": 1345508.3333333333,
+        "sized_labels": 1345702.0833333333,
+        "measure_labels": 482945.625,
+        "fixed_font": 105997.5,
+        "same_draw": 20139.916666666668
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 0,
+        "peak": 26897
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    },
+    "change": {
+      "ns": {
+        "import": 39885300,
+        "first_load": 81200,
+        "load": 5083.333333333333,
+        "one_box": 313981.0,
+        "four_boxes": 504741.3333333333,
+        "large_frame": 1336412.5,
+        "sized_labels": 1190214.5833333333,
+        "measure_labels": 402564.375,
+        "fixed_font": 112751.5,
+        "same_draw": 19728.833333333332
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 12869,
+        "peak": 27057
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    }
+  },
+  {
+    "order": [
+      "change",
+      "base"
+    ],
+    "change": {
+      "ns": {
+        "import": 36172400,
+        "first_load": 78300,
+        "load": 5448.333333333333,
+        "one_box": 312787.0,
+        "four_boxes": 489064.0,
+        "large_frame": 1299783.3333333333,
+        "sized_labels": 1173456.25,
+        "measure_labels": 415960.625,
+        "fixed_font": 110705.5,
+        "same_draw": 20662.916666666668
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 12869,
+        "peak": 27057
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    },
+    "base": {
+      "ns": {
+        "import": 34987700,
+        "first_load": 78500,
+        "load": 23324.166666666668,
+        "one_box": 320256.5,
+        "four_boxes": 508032.0,
+        "large_frame": 1341395.8333333333,
+        "sized_labels": 1362562.5,
+        "measure_labels": 502776.875,
+        "fixed_font": 108296.0,
+        "same_draw": 21045.25
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 0,
+        "peak": 26897
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    }
+  },
+  {
+    "order": [
+      "base",
+      "change"
+    ],
+    "base": {
+      "ns": {
+        "import": 36377000,
+        "first_load": 90000,
+        "load": 23186.555555555555,
+        "one_box": 343033.5,
+        "four_boxes": 531493.3333333334,
+        "large_frame": 1295279.1666666667,
+        "sized_labels": 1336235.4166666667,
+        "measure_labels": 489550.0,
+        "fixed_font": 117700.0,
+        "same_draw": 20326.583333333332
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 0,
+        "peak": 26897
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    },
+    "change": {
+      "ns": {
+        "import": 35555500,
+        "first_load": 80900,
+        "load": 5041.111111111111,
+        "one_box": 323272.5,
+        "four_boxes": 516149.3333333333,
+        "large_frame": 1336033.3333333333,
+        "sized_labels": 1186212.5,
+        "measure_labels": 408003.75,
+        "fixed_font": 125449.5,
+        "same_draw": 20532.0
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 12869,
+        "peak": 27057
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    }
+  },
+  {
+    "order": [
+      "change",
+      "base"
+    ],
+    "change": {
+      "ns": {
+        "import": 35485800,
+        "first_load": 82200,
+        "load": 5049.722222222223,
+        "one_box": 308620.0,
+        "four_boxes": 503684.0,
+        "large_frame": 1348462.5,
+        "sized_labels": 1170116.6666666667,
+        "measure_labels": 412988.75,
+        "fixed_font": 107041.5,
+        "same_draw": 20232.916666666668
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 12869,
+        "peak": 27057
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    },
+    "base": {
+      "ns": {
+        "import": 35715200,
+        "first_load": 119000,
+        "load": 23960.944444444445,
+        "one_box": 321682.5,
+        "four_boxes": 520062.6666666667,
+        "large_frame": 1283862.5,
+        "sized_labels": 1339087.5,
+        "measure_labels": 489396.875,
+        "fixed_font": 113237.0,
+        "same_draw": 20487.25
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 0,
+        "peak": 26897
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    }
+  },
+  {
+    "order": [
+      "base",
+      "change"
+    ],
+    "base": {
+      "ns": {
+        "import": 35006500,
+        "first_load": 77400,
+        "load": 23674.944444444445,
+        "one_box": 334014.5,
+        "four_boxes": 543640.0,
+        "large_frame": 1330287.5,
+        "sized_labels": 1343183.3333333333,
+        "measure_labels": 566319.375,
+        "fixed_font": 112731.0,
+        "same_draw": 20044.0
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 0,
+        "peak": 26897
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    },
+    "change": {
+      "ns": {
+        "import": 35668400,
+        "first_load": 80300,
+        "load": 5083.888888888889,
+        "one_box": 321631.0,
+        "four_boxes": 510950.6666666667,
+        "large_frame": 1279420.8333333333,
+        "sized_labels": 1160572.9166666667,
+        "measure_labels": 414839.375,
+        "fixed_font": 117062.5,
+        "same_draw": 20216.25
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 12869,
+        "peak": 27057
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    }
+  },
+  {
+    "order": [
+      "change",
+      "base"
+    ],
+    "change": {
+      "ns": {
+        "import": 36273500,
+        "first_load": 81500,
+        "load": 5038.555555555556,
+        "one_box": 304063.0,
+        "four_boxes": 518178.6666666667,
+        "large_frame": 1283841.6666666667,
+        "sized_labels": 1192693.75,
+        "measure_labels": 408758.125,
+        "fixed_font": 115967.0,
+        "same_draw": 25652.916666666668
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 12869,
+        "peak": 27057
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    },
+    "base": {
+      "ns": {
+        "import": 34867700,
+        "first_load": 79800,
+        "load": 23463.666666666668,
+        "one_box": 337422.0,
+        "four_boxes": 518509.3333333333,
+        "large_frame": 1306837.5,
+        "sized_labels": 1351952.0833333333,
+        "measure_labels": 493569.375,
+        "fixed_font": 118654.0,
+        "same_draw": 20127.916666666668
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 0,
+        "peak": 26897
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    }
+  },
+  {
+    "order": [
+      "base",
+      "change"
+    ],
+    "base": {
+      "ns": {
+        "import": 36565700,
+        "first_load": 88900,
+        "load": 23285.722222222223,
+        "one_box": 319942.0,
+        "four_boxes": 514712.0,
+        "large_frame": 1337829.1666666667,
+        "sized_labels": 1562197.9166666667,
+        "measure_labels": 482745.625,
+        "fixed_font": 106290.0,
+        "same_draw": 21159.166666666668
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 0,
+        "peak": 26897
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    },
+    "change": {
+      "ns": {
+        "import": 34927400,
+        "first_load": 93800,
+        "load": 6059.388888888889,
+        "one_box": 305834.0,
+        "four_boxes": 510189.3333333333,
+        "large_frame": 1295020.8333333333,
+        "sized_labels": 1199635.4166666667,
+        "measure_labels": 405779.375,
+        "fixed_font": 113837.0,
+        "same_draw": 20375.416666666668
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 12869,
+        "peak": 27057
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    }
+  },
+  {
+    "order": [
+      "change",
+      "base"
+    ],
+    "change": {
+      "ns": {
+        "import": 34786300,
+        "first_load": 82500,
+        "load": 5093.333333333333,
+        "one_box": 315043.0,
+        "four_boxes": 502264.0,
+        "large_frame": 1340550.0,
+        "sized_labels": 1210416.6666666667,
+        "measure_labels": 409613.75,
+        "fixed_font": 113592.5,
+        "same_draw": 20189.416666666668
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 12869,
+        "peak": 27057
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    },
+    "base": {
+      "ns": {
+        "import": 35790000,
+        "first_load": 79500,
+        "load": 22683.555555555555,
+        "one_box": 326860.5,
+        "four_boxes": 532526.6666666666,
+        "large_frame": 1413050.0,
+        "sized_labels": 1384795.8333333333,
+        "measure_labels": 487389.375,
+        "fixed_font": 107880.5,
+        "same_draw": 20426.583333333332
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 0,
+        "peak": 26897
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    }
+  },
+  {
+    "order": [
+      "base",
+      "change"
+    ],
+    "base": {
+      "ns": {
+        "import": 34716200,
+        "first_load": 84000,
+        "load": 24031.88888888889,
+        "one_box": 327635.0,
+        "four_boxes": 627920.0,
+        "large_frame": 1312316.6666666667,
+        "sized_labels": 1353318.75,
+        "measure_labels": 500583.125,
+        "fixed_font": 112984.0,
+        "same_draw": 20721.416666666668
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 0,
+        "peak": 26897
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    },
+    "change": {
+      "ns": {
+        "import": 34942300,
+        "first_load": 98900,
+        "load": 5035.888888888889,
+        "one_box": 300687.5,
+        "four_boxes": 519365.3333333333,
+        "large_frame": 1299329.1666666667,
+        "sized_labels": 1231068.75,
+        "measure_labels": 416620.625,
+        "fixed_font": 107785.0,
+        "same_draw": 20341.916666666668
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 12869,
+        "peak": 27057
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    }
+  },
+  {
+    "order": [
+      "change",
+      "base"
+    ],
+    "change": {
+      "ns": {
+        "import": 34465000,
+        "first_load": 79300,
+        "load": 5252.388888888889,
+        "one_box": 318768.0,
+        "four_boxes": 517340.0,
+        "large_frame": 1305100.0,
+        "sized_labels": 1186579.1666666667,
+        "measure_labels": 420785.625,
+        "fixed_font": 113379.5,
+        "same_draw": 20395.0
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 12869,
+        "peak": 27057
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    },
+    "base": {
+      "ns": {
+        "import": 35415800,
+        "first_load": 78400,
+        "load": 23349.0,
+        "one_box": 328730.5,
+        "four_boxes": 550286.6666666666,
+        "large_frame": 1323658.3333333333,
+        "sized_labels": 1356395.8333333333,
+        "measure_labels": 488799.375,
+        "fixed_font": 112043.0,
+        "same_draw": 20833.166666666668
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 0,
+        "peak": 26897
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    }
+  },
+  {
+    "order": [
+      "base",
+      "change"
+    ],
+    "base": {
+      "ns": {
+        "import": 34602900,
+        "first_load": 78100,
+        "load": 24403.88888888889,
+        "one_box": 365950.0,
+        "four_boxes": 531258.6666666666,
+        "large_frame": 1327454.1666666667,
+        "sized_labels": 1378333.3333333333,
+        "measure_labels": 716024.375,
+        "fixed_font": 168236.0,
+        "same_draw": 24397.083333333332
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 0,
+        "peak": 26897
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    },
+    "change": {
+      "ns": {
+        "import": 45005800,
+        "first_load": 113800,
+        "load": 7785.555555555556,
+        "one_box": 441124.0,
+        "four_boxes": 740645.3333333334,
+        "large_frame": 1524720.8333333333,
+        "sized_labels": 1397404.1666666667,
+        "measure_labels": 413708.125,
+        "fixed_font": 155028.0,
+        "same_draw": 33788.75
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 12869,
+        "peak": 27057
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    }
+  },
+  {
+    "order": [
+      "change",
+      "base"
+    ],
+    "change": {
+      "ns": {
+        "import": 52920200,
+        "first_load": 120900,
+        "load": 7420.444444444444,
+        "one_box": 350413.5,
+        "four_boxes": 576721.3333333334,
+        "large_frame": 1338104.1666666667,
+        "sized_labels": 1895414.5833333333,
+        "measure_labels": 819059.375,
+        "fixed_font": 212633.0,
+        "same_draw": 32957.666666666664
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 12869,
+        "peak": 27057
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    },
+    "base": {
+      "ns": {
+        "import": 44891300,
+        "first_load": 106400,
+        "load": 23753.88888888889,
+        "one_box": 371341.0,
+        "four_boxes": 520594.6666666667,
+        "large_frame": 1347808.3333333333,
+        "sized_labels": 1360637.5,
+        "measure_labels": 483976.25,
+        "fixed_font": 109505.0,
+        "same_draw": 20379.416666666668
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 0,
+        "peak": 26897
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    }
+  },
+  {
+    "order": [
+      "base",
+      "change"
+    ],
+    "base": {
+      "ns": {
+        "import": 35228200,
+        "first_load": 79100,
+        "load": 24246.0,
+        "one_box": 342085.0,
+        "four_boxes": 530902.6666666666,
+        "large_frame": 1283929.1666666667,
+        "sized_labels": 1339712.5,
+        "measure_labels": 505985.625,
+        "fixed_font": 111305.5,
+        "same_draw": 20944.5
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 0,
+        "peak": 26897
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    },
+    "change": {
+      "ns": {
+        "import": 35062100,
+        "first_load": 78400,
+        "load": 5015.555555555556,
+        "one_box": 301965.5,
+        "four_boxes": 511224.0,
+        "large_frame": 1323387.5,
+        "sized_labels": 1171962.5,
+        "measure_labels": 409026.875,
+        "fixed_font": 111079.5,
+        "same_draw": 20090.666666666668
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 12869,
+        "peak": 27057
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    }
+  },
+  {
+    "order": [
+      "change",
+      "base"
+    ],
+    "change": {
+      "ns": {
+        "import": 35647900,
+        "first_load": 83100,
+        "load": 5120.333333333333,
+        "one_box": 298118.5,
+        "four_boxes": 508712.0,
+        "large_frame": 1337154.1666666667,
+        "sized_labels": 1190191.6666666667,
+        "measure_labels": 411335.625,
+        "fixed_font": 108895.5,
+        "same_draw": 20554.833333333332
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 12869,
+        "peak": 27057
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    },
+    "base": {
+      "ns": {
+        "import": 37678700,
+        "first_load": 88600,
+        "load": 22952.944444444445,
+        "one_box": 328653.5,
+        "four_boxes": 535314.6666666666,
+        "large_frame": 1339508.3333333333,
+        "sized_labels": 1378877.0833333333,
+        "measure_labels": 483079.375,
+        "fixed_font": 110241.0,
+        "same_draw": 20185.166666666668
+      },
+      "checks": {
+        "one_box": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "four_boxes": "350487b332af4dbe1f30c83ac367f1052928aacbc16394497d0b5ec18aff8297",
+        "large_frame": "79390d8d23ada13bdc548ba51599057fbdd03f227957b703578f5ad05193f2f6",
+        "sized_labels": "5d9a95e02f7641027827290e0630e75177cd1447bee3be91ce79038e01d95eab",
+        "measure_labels": [
+          [
+            0,
+            3,
+            50,
+            12
+          ],
+          [
+            0,
+            4,
+            50,
+            14
+          ],
+          [
+            0,
+            5,
+            84,
+            19
+          ],
+          [
+            0,
+            5,
+            71,
+            22
+          ]
+        ],
+        "fixed_font": "6d1d6b598bbeaaa935777f71f38d07449328a3bd96bf16a877f721f996bb6007",
+        "same_draw": [
+          0,
+          2,
+          43,
+          10
+        ],
+        "matrix": "295d09b18ca3cbd140d8d5d615fc8b21e9119b5cbeaa00e65c0a65263539663a",
+        "0": "font size must be greater than 0, not 0",
+        "-4": "font size must be greater than 0, not -4"
+      },
+      "memory": {
+        "retained": 0,
+        "peak": 26897
+      },
+      "pillow": "13.1.0.dev0",
+      "python": "3.11.9",
+      "freetype": "2.15.0",
+      "payload": 12676
+    }
+  }
+]
